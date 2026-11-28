@@ -2,6 +2,8 @@
 
 A simple command-line task manager built with C# / .NET. Tasks are stored in a `tasks.json` file in the current directory.
 
+Project URL: https://roadmap.sh/projects/task-tracker
+
 ## Requirements
 
 [.NET SDK](https://dotnet.microsoft.com/download) (latest LTS)
